@@ -1,45 +1,45 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:1a1b26,50:3d59a1,100:7ee787&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=c0caf5&fontSize=34&fontAlignY=40&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot&descSize=15&descAlignY=62&descColor=a9b1d6" alt="tareq@portfolio" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0d1b14,60:0f3d26,100:00ff88&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=00ff88&fontSize=34&fontAlignY=40&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot&descSize=15&descAlignY=62&descColor=00ff88" alt="tareq@portfolio" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2400&pause=3500&color=7ee787&background=1a1b26&center=true&vCenter=true&repeat=true&width=760&height=70&lines=Md.+Tareq+Hasan" alt="Md. Tareq Hasan">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2400&pause=3500&color=00ff88&background=0d1b14&center=true&vCenter=true&repeat=true&width=760&height=70&lines=Md.+Tareq+Hasan" alt="Md. Tareq Hasan">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=1200&color=7aa2f7&background=1a1b26&center=true&vCenter=true&repeat=true&width=760&height=40&lines=%E2%9D%AF+whoami;Backend+Developer+%C2%B7+Java+%26+Spring+Boot;Docker+%C2%B7+Nginx+%C2%B7+VPS+%C2%B7+HTTPS;Flutter+%C2%B7+React+%C2%B7+PostgreSQL;DSA+%26+System+Design+%E2%80%94+learning+daily;%E2%9D%AF+.%2Fopen_to_collaborate.sh" alt="❯ whoami">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=1200&color=7ee787&background=0d1b14&center=true&vCenter=true&repeat=true&width=760&height=40&lines=%E2%9D%AF+whoami;Backend+Developer+%C2%B7+Java+%26+Spring+Boot;Docker+%C2%B7+Nginx+%C2%B7+VPS+%C2%B7+HTTPS;Flutter+%C2%B7+React+%C2%B7+PostgreSQL;DSA+%26+System+Design+%E2%80%94+learning+daily;%E2%9D%AF+.%2Fopen_to_collaborate.sh" alt="❯ whoami">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=500&color=9ece6a&background=1a1b26&center=true&vCenter=true&repeat=true&width=760&height=36&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+...;%5B+OK+%5D+Docker+daemon+running+...;%5B+OK+%5D+Nginx+%2B+HTTPS+online+...;%5B+..+%5D+Compiling+dreams+into+production;%5B+OK+%5D+System+ready.+Welcome%21" alt="[ OK ] Loading Java 21 runtime...">
-
-<br>
-
-<a href="#about"><img src="https://img.shields.io/badge/%E2%9D%AF-about-1a1b26?style=for-the-badge&labelColor=7ee787" alt="about"></a>
-<a href="#skills"><img src="https://img.shields.io/badge/%E2%9D%AF-skills-1a1b26?style=for-the-badge&labelColor=7ee787" alt="skills"></a>
-<a href="#projects"><img src="https://img.shields.io/badge/%E2%9D%AF-projects-1a1b26?style=for-the-badge&labelColor=7ee787" alt="projects"></a>
-<a href="#education"><img src="https://img.shields.io/badge/%E2%9D%AF-education-1a1b26?style=for-the-badge&labelColor=7ee787" alt="education"></a>
-<a href="#stats"><img src="https://img.shields.io/badge/%E2%9D%AF-stats-1a1b26?style=for-the-badge&labelColor=7ee787" alt="stats"></a>
-<a href="#contact"><img src="https://img.shields.io/badge/%E2%9D%AF-contact-1a1b26?style=for-the-badge&labelColor=7ee787" alt="contact"></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=500&color=9ece6a&background=0d1b14&center=true&vCenter=true&repeat=true&width=760&height=36&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+...;%5B+OK+%5D+Docker+daemon+running+...;%5B+OK+%5D+Nginx+%2B+HTTPS+online+...;%5B+..+%5D+Compiling+dreams+into+production;%5B+OK+%5D+System+ready.+Welcome%21" alt="[ OK ] Loading Java 21 runtime...">
 
 <br>
 
-<img src="https://img.shields.io/badge/status-open__to__work-7ee787?style=for-the-badge&labelColor=1a1b26" alt="Open to work">
-<img src="https://img.shields.io/badge/CSE-Comilla_University-7aa2f7?style=for-the-badge&labelColor=1a1b26" alt="Comilla University CSE">
-<img src="https://img.shields.io/badge/Bangladesh-%F0%9F%87%A7%F0%9F%87%A9-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="Bangladesh">
+<a href="#about"><img src="https://img.shields.io/badge/%E2%9D%AF-about-0d1b14?style=for-the-badge&labelColor=00ff88" alt="about"></a>
+<a href="#skills"><img src="https://img.shields.io/badge/%E2%9D%AF-skills-0d1b14?style=for-the-badge&labelColor=00ff88" alt="skills"></a>
+<a href="#projects"><img src="https://img.shields.io/badge/%E2%9D%AF-projects-0d1b14?style=for-the-badge&labelColor=00ff88" alt="projects"></a>
+<a href="#education"><img src="https://img.shields.io/badge/%E2%9D%AF-education-0d1b14?style=for-the-badge&labelColor=00ff88" alt="education"></a>
+<a href="#stats"><img src="https://img.shields.io/badge/%E2%9D%AF-stats-0d1b14?style=for-the-badge&labelColor=00ff88" alt="stats"></a>
+<a href="#contact"><img src="https://img.shields.io/badge/%E2%9D%AF-contact-0d1b14?style=for-the-badge&labelColor=00ff88" alt="contact"></a>
 
-<img src="https://komarev.com/ghpvc/?username=mdtareqhasan&label=PROFILE+VIEWS&color=7ee787&style=for-the-badge&labelColor=1a1b26" alt="Profile views">
+<br>
+
+<img src="https://img.shields.io/badge/status-open__to__work-00ff88?style=for-the-badge&labelColor=0d1b14" alt="Open to work">
+<img src="https://img.shields.io/badge/CSE-Comilla_University-3fb950?style=for-the-badge&labelColor=0d1b14" alt="Comilla University CSE">
+<img src="https://img.shields.io/badge/Bangladesh-%F0%9F%87%A7%F0%9F%87%A9-56d364?style=for-the-badge&labelColor=0d1b14" alt="Bangladesh">
+
+<img src="https://komarev.com/ghpvc/?username=mdtareqhasan&label=PROFILE+VIEWS&color=00ff88&style=for-the-badge&labelColor=0d1b14" alt="Profile views">
 
 <a href="https://github.com/mdtareqhasan">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hasantareqoishi@gmail.com">Email</a>
 
 </div>
 
-```yaml
-# tareq@portfolio:~$ neofetch
-os:       "Comilla, Bangladesh 🇧🇩"
-uni:      "Comilla University · CSE"
-cgpa:     3.54
-role:     "Backend Developer"
-stack:    "Java · Spring Boot · PostgreSQL"
-devops:   "Docker · Nginx · VPS · HTTPS"
-clients:  "Flutter · React"
-learning: "DSA · System Design"
-status:   "● Open to Work"
+```diff
+$ neofetch
++ os ......... Comilla, Bangladesh 🇧🇩
++ uni ........ Comilla University · CSE
++ cgpa ....... 3.54 / 4.00
++ role ....... Backend Developer
++ stack ...... Java · Spring Boot · PostgreSQL
++ devops ..... Docker · Nginx · VPS · HTTPS
++ clients .... Flutter · React
++ learning ... DSA · System Design
++ status ..... ● Open to Work
 ```
 
 ```diff
@@ -52,38 +52,37 @@ $ ./status.sh
 ---
 
 <a name="about"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+about.md" alt="❯ cat about.md">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+about.md" alt="❯ cat about.md">
 
 > CSE student at Comilla University focused on backend engineering. I build secure REST APIs with **Java and Spring Boot**, work with **PostgreSQL** and **MySQL**, and have deployed real applications end-to-end using **Docker, Docker Compose, a Linux VPS, Nginx and HTTPS**. I also build **Flutter** and **React** clients, and I'm actively practising **DSA** and learning **System Design**.
 
-```yaml
-build:  "REST APIs, auth, database design"
-deploy: "containers, Nginx, HTTPS, monitoring"
-learn:  "DSA, System Design"
+```diff
++ build  → REST APIs, auth, database design
++ deploy → containers, Nginx, HTTPS, monitoring
++ learn  → DSA, System Design
 ```
 
 ---
 
 <a name="skills"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+ls+skills%2F" alt="❯ ls skills/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+ls+skills%2F" alt="❯ ls skills/">
 
-```yaml
-backend:
-  - "Java · Spring Boot"
-  - "Spring Security · Spring Data JPA"
-  - "Hibernate · REST API · JWT · OAuth2"
-database:
-  - "PostgreSQL · MySQL · Firebase"
-  - "Flyway"
-devops:
-  - "Docker · Docker Compose · Linux"
-  - "Nginx · VPS Deployment · HTTPS"
-  - "Prometheus · Grafana"
-frontend:
-  - "React · TypeScript · Tailwind CSS"
-  - "Flutter · Dart"
-fundamentals:
-  - "DSA · OOP · System Design"
+```diff
++ backend/
+  Java · Spring Boot
+  Spring Security · Spring Data JPA
+  Hibernate · REST API · JWT · OAuth2
++ database/
+  PostgreSQL · MySQL · Firebase · Flyway
++ devops/
+  Docker · Docker Compose · Linux
+  Nginx · VPS Deployment · HTTPS
+  Prometheus · Grafana
++ frontend/
+  React · TypeScript · Tailwind CSS
+  Flutter · Dart
++ fundamentals/
+  DSA · OOP · System Design
 ```
 
 <p align="center">
@@ -105,14 +104,14 @@ fundamentals:
 ---
 
 <a name="projects"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cd+projects%2F" alt="❯ cd projects/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cd+projects%2F" alt="❯ cd projects/">
 
 
 ### `[1/4]` 🚌 CoU Bus Tracker (CoU Jatra)
 
-```yaml
-status: "● deployed in production"
-java: 21
+```diff
++ status : ● deployed in production
++ java   : 21
 ```
 
 A transport platform for Comilla University students, teachers and staff, with live bus tracking.
@@ -137,9 +136,9 @@ A transport platform for Comilla University students, teachers and staff, with l
 
 ### `[2/4]` ⛽ Fuel Supply Intelligence
 
-```yaml
-status: "● reviewer demo on VPS (gated)"
-java: 25
+```diff
++ status : ● reviewer demo on VPS (gated)
++ java   : 25
 ```
 
 An operator platform that turns simulator snapshots into risk analysis, forecasts and shipment proposals that a human must approve.
@@ -165,9 +164,9 @@ An operator platform that turns simulator snapshots into risk analysis, forecast
 
 ### `[3/4]` 🏥 Medicare HMS
 
-```yaml
-status: "● 2025 · full-stack"
-java: 17
+```diff
++ status : ● 2025 · full-stack
++ java   : 17
 ```
 
 A hospital management system covering patients, doctors, pharmacy, laboratory and billing, with an AI assistant.
@@ -193,8 +192,8 @@ A hospital management system covering patients, doctors, pharmacy, laboratory an
 
 ### `[4/4]` 📒 Smart Contact Manager
 
-```yaml
-status: "● 2024 · web application"
+```diff
++ status : ● 2024 · web application
 ```
 
 A contact management web app with social login and email features.
@@ -212,62 +211,62 @@ A contact management web app with social login and email features.
 ---
 
 <a name="education"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+education.txt" alt="❯ cat education.txt">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+education.txt" alt="❯ cat education.txt">
 
-```yaml
-degree:     "B.Sc. in CSE"
-university: "Comilla University"
-cgpa:       3.54   # out of 4.00
-period:     "2023 – 2027 (Running)"
+```diff
++ degree     : B.Sc. in CSE
++ university : Comilla University
++ cgpa       : 3.54 / 4.00
++ period     : 2023 – 2027 (Running)
 ```
 
 ---
 
 <a name="stats"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+git+stats" alt="❯ git stats">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+git+stats" alt="❯ git stats">
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=dark&background=0d1b14&ring=00ff88&fire=7ee787&currStreakNum=00ff88&sideNums=7ee787&currStreakLabel=00ff88&sideLabels=56d364&dates=9ece6a&hide_border=true&border_radius=10" alt="GitHub streak">
 </p>
 
 <p align="center">
-<img src="https://ghchart.rshah.org/7ee787/mdtareqhasan" alt="GitHub contribution graph" width="100%">
+<img src="https://ghchart.rshah.org/00ff88/mdtareqhasan" alt="GitHub contribution graph" width="100%">
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/github/followers/mdtareqhasan?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7" alt="Followers">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmdtareqhasan&query=%24.public_repos&label=public%20repos&style=for-the-badge&labelColor=1a1b26&color=bb9af7" alt="Public repositories">
+<img src="https://img.shields.io/github/followers/mdtareqhasan?style=for-the-badge&logo=github&labelColor=0d1b14&color=3fb950" alt="Followers">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmdtareqhasan&query=%24.public_repos&label=public%20repos&style=for-the-badge&labelColor=0d1b14&color=56d364" alt="Public repositories">
 </p>
 
 ---
 
 <a name="achievements"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+achievements.log" alt="❯ cat achievements.log">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+achievements.log" alt="❯ cat achievements.log">
 
 ```diff
 + [2026] 🌐 CoU Bus Tracker → production
 + [2026] ⛽ Fuel Supply Intelligence demo live
 + [2026] 🥇 HackFusion 2026 · Leading Univ.
-! [ now] 📊 DSA & System Design practice
++ [ now] 📊 DSA & System Design practice
 ```
 
 ---
 
 <a name="contact"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=7ee787&background=1a1b26&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+.%2Fcontact.sh" alt="❯ ./contact.sh">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+.%2Fcontact.sh" alt="❯ ./contact.sh">
 
 <p align="center">
-<a href="mailto:hasantareqoishi@gmail.com"><img src="https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-bb9af7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26" alt="Email"></a>
-<a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/"><img src="https://img.shields.io/badge/LinkedIn-md--tareq--hasan-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn"></a>
-<a href="https://github.com/mdtareqhasan"><img src="https://img.shields.io/badge/GitHub-mdtareqhasan-7ee787?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26" alt="GitHub"></a>
+<a href="mailto:hasantareqoishi@gmail.com"><img src="https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-2ea043?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1b14" alt="Email"></a>
+<a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/"><img src="https://img.shields.io/badge/LinkedIn-md--tareq--hasan-3fb950?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1b14" alt="LinkedIn"></a>
+<a href="https://github.com/mdtareqhasan"><img src="https://img.shields.io/badge/GitHub-mdtareqhasan-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1b14" alt="GitHub"></a>
 </p>
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=mdtareqhasan&label=PROFILE+VIEWS&color=7ee787&style=for-the-badge&labelColor=1a1b26" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=mdtareqhasan&label=PROFILE+VIEWS&color=00ff88&style=for-the-badge&labelColor=0d1b14" alt="Profile views">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1800&color=7ee787&background=1a1b26&center=true&vCenter=true&repeat=true&width=700&height=40&lines=%E2%9D%AF+echo+%22Still+learning.+Still+building.%22;Still+learning.+Still+building.;%E2%9D%AF+_" alt="Still learning. Still building.">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1800&color=00ff88&background=0d1b14&center=true&vCenter=true&repeat=true&width=700&height=40&lines=%E2%9D%AF+echo+%22Still+learning.+Still+building.%22;Still+learning.+Still+building.;%E2%9D%AF+_" alt="Still learning. Still building.">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7ee787,50:3d59a1,100:1a1b26&height=110&section=footer&animation=fadeIn" alt="" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:0f3d26,100:0d1b14&height=110&section=footer&animation=fadeIn" alt="" width="100%">
 
 </div>
