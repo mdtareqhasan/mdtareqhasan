@@ -184,6 +184,17 @@ Java 25 · Spring Boot 3.5 · React 18 · TypeScript · Vite · PostgreSQL 16 ·
 
 > Manages patients, doctors, appointments, prescriptions, lab tests, pharmacy and billing (BDT) in one platform.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/dashboard-dark.png" width="315" alt="Dashboard">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/curebot.png" width="315" alt="CureBot AI">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/doctors.png" width="315" alt="Doctors">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/appointment-booking.png" width="315" alt="Appointment booking">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/pharmacy.png" width="315" alt="Pharmacy">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/analytics.png" width="315" alt="Analytics">
+
+</div>
+
 ```bash
 $ cat features.txt
 [✓] 🤖 AI assistant "CureBot" (Groq LLM) — medical FAQs, appointment guidance & lab-result explanations
@@ -234,14 +245,12 @@ Period : 2023 – 2027 (Running)
 
 <div align="center">
 
-![Tareq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtareqhasan&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtareqhasan&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
-
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/mdtareqhasan)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdtareqhasan&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=ffffff&area=true&area_color=7aa2f7&hide_border=true)
+![followers](https://img.shields.io/github/followers/mdtareqhasan?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)
+![repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmdtareqhasan&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&labelColor=1a1b26&color=bb9af7)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=mdtareqhasan&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=7&margin-w=8)
+![contributions](https://ghchart.rshah.org/7aa2f7/mdtareqhasan)
 
 </div>
 
@@ -251,11 +260,11 @@ Period : 2023 – 2027 (Running)
 [![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+achievements.log)](#)
 
 ```bash
-[2026] 🌐 Deployed a live production system (CoU Bus Tracker) on VPS with Docker, Nginx & PostgreSQL
-[2026] ⛽ Fuel Supply Intelligence — reviewer demo live on VPS with HTTPS, Prometheus & Grafana
-[2026] 🥇 HackFusion 2026 — participant, Leading University, Sylhet
-[----] 📝 System Design notes (PDF): Scalability, CAP Theorem, Microservices & more
-[now ] 📊 Actively practising DSA for strong fundamentals
+[2026] 🌐 Live production system: CoU Bus Tracker
+[2026] ⛽ Fuel Supply Intelligence — demo live (HTTPS)
+[2026] 🥇 HackFusion 2026 — Leading Univ., Sylhet
+[----] 📝 System Design notes (PDF): CAP, scaling..
+[now ] 📊 Practising DSA daily
 ```
 
 ---
