@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=170&color=0:1a1b26,50:3d59a1,100:bb9af7&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=c0caf5&fontSize=36&fontAlignY=38&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot%20%C2%B7%20Docker%20%26%20VPS&descSize=16&descAlignY=60&descColor=a9b1d6)
+
 
 [![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=7aa2f7&background=1a1b26&center=true&vCenter=true&repeat=true&width=820&height=56&lines=tareq%40portfolio%3A~%24+whoami;Md.+Tareq+Hasan;Backend+Developer+%7C+Java+%26+Spring+Boot;Docker+%26+VPS+Deployment+%7C+Nginx+%7C+HTTPS;Flutter+%7C+React+%7C+PostgreSQL;DSA+%26+System+Design+%E2%80%94+practising+daily;tareq%40portfolio%3A~%24+.%2Fopen_to_collaborate.sh)](#)
 
