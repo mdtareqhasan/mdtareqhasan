@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=rect&height=110&color=0:0d1117,100:00FF88&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=00FF88&fontSize=34&fontAlign=50&fontAlignY=55&animation=twinkling&stroke=00FF88&strokeWidth=1)
+![header](https://capsule-render.vercel.app/api?type=waving&height=170&color=0:1a1b26,50:3d59a1,100:bb9af7&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=c0caf5&fontSize=36&fontAlignY=38&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot%20%C2%B7%20Docker%20%26%20VPS&descSize=16&descAlignY=60&descColor=a9b1d6)
 
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=00FF88&center=true&vCenter=true&repeat=true&width=820&height=50&lines=tareq%40portfolio%3A~%24+whoami;Md.+Tareq+Hasan;Backend+Developer+%7C+Java+%26+Spring+Boot;Docker+%7C+VPS+Deployment+%7C+Nginx;Flutter+%7C+React+%7C+PostgreSQL;DSA+%26+System+Design+Learner;tareq%40portfolio%3A~%24+.%2Fopen_to_collaborate.sh)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=7aa2f7&background=1a1b26&center=true&vCenter=true&repeat=true&width=820&height=56&lines=tareq%40portfolio%3A~%24+whoami;Md.+Tareq+Hasan;Backend+Developer+%7C+Java+%26+Spring+Boot;Docker+%26+VPS+Deployment+%7C+Nginx+%7C+HTTPS;Flutter+%7C+React+%7C+PostgreSQL;DSA+%26+System+Design+%E2%80%94+practising+daily;tareq%40portfolio%3A~%24+.%2Fopen_to_collaborate.sh)](#)
 
 ```
 ████████╗ █████╗ ██████╗ ███████╗ ██████╗ 
@@ -21,41 +21,49 @@
                                           
 ```
 
-![status](https://img.shields.io/badge/status-open__to__work-00FF88?style=flat-square&labelColor=0d1117)
-![location](https://img.shields.io/badge/location-Comilla%2C_BD-00FF88?style=flat-square&labelColor=0d1117)
-![uni](https://img.shields.io/badge/CSE-Comilla_University-00FF88?style=flat-square&labelColor=0d1117)
-[![Profile Views](https://komarev.com/ghpvc/?username=mdtareqhasan&color=00FF88&style=flat-square&label=VIEWS&labelColor=0d1117)](https://github.com/mdtareqhasan)
+![status](https://img.shields.io/badge/status-open__to__work-9ece6a?style=for-the-badge&labelColor=1a1b26)
+![uni](https://img.shields.io/badge/CSE-Comilla_University-7aa2f7?style=for-the-badge&labelColor=1a1b26)
+![loc](https://img.shields.io/badge/Comilla-Bangladesh-bb9af7?style=for-the-badge&labelColor=1a1b26)
+
+[![Profile Views](https://komarev.com/ghpvc/?username=mdtareqhasan&color=7aa2f7&style=flat-square&label=PROFILE+VIEWS&labelColor=1a1b26)](https://github.com/mdtareqhasan)
 
 </div>
 
 ---
 
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=500&color=00FF88&center=false&vCenter=true&repeat=true&width=620&height=30&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+16+...;%5B+OK+%5D+Docker+daemon+is+running+...;%5B+OK+%5D+Nginx+reverse+proxy+online+...;%5B+..+%5D+Compiling+dreams+into+production+...;%5B+OK+%5D+System+ready.+Welcome%21)](#)
+<div align="center">
+
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=500&color=9ece6a&background=1a1b26&center=false&vCenter=true&repeat=true&width=640&height=40&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+16+...;%5B+OK+%5D+Docker+daemon+is+running+...;%5B+OK+%5D+Nginx+%2B+HTTPS+online+...;%5B+..+%5D+Compiling+dreams+into+production+...;%5B+OK+%5D+System+ready.+Welcome%21)](#)
+
+</div>
 
 ```bash
 tareq@portfolio:~$ neofetch
 
   ████████╗      OS ........... Comilla, Bangladesh 🇧🇩
-  ╚══██╔══╝      Host ......... Comilla University (CSE 2023–2027)
+  ╚══██╔══╝      Host ......... Comilla University — B.Sc. CSE (2023–2027)
+     ██║         CGPA ......... 3.54 / 4.00
      ██║         Role ......... Backend Developer
-     ██║         Stack ........ Java · Spring Boot · PostgreSQL
-     ██║         DevOps ....... Docker · Nginx · Linux VPS
-     ╚═╝         Mobile ....... Flutter · Dart · Riverpod
+     ██║         Stack ........ Java 21 · Spring Boot 3 · PostgreSQL
+     ╚═╝         DevOps ....... Docker · Nginx · Linux VPS · HTTPS
+                 Mobile ....... Flutter · Dart · Riverpod
                  Web .......... React · TypeScript · Tailwind
-                 Learning ..... DSA · System Design
-                 Status ....... ● Open to Work
+                 Practising ... DSA · System Design (daily)
+                 Status ....... ● Open to internships, part-time & collaboration
 ```
 
 ---
 
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+ls+~%2Fnavigation)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+ls+~%2Fnavigation)](#)
 
-[`about`](#about) · [`skills`](#skills) · [`projects`](#projects) · [`stats`](#stats) · [`achievements`](#achievements) · [`contact`](#contact)
+[`about`](#about) · [`skills`](#skills) · [`projects`](#projects) · [`education`](#education) · [`stats`](#stats) · [`achievements`](#achievements) · [`contact`](#contact)
 
 ---
 
 <a name="about"></a>
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+cat+about.md)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+about.md)](#)
+
+> CSE student at Comilla University focused on backend engineering. I build secure, scalable REST APIs with **Java 21 & Spring Boot 3**, and I have deployed a **live production system end-to-end** — Docker, PostgreSQL, Nginx and HTTPS on a VPS. I also build mobile (Flutter) and web (React) clients, and practise DSA & System Design daily.
 
 ```java
 public class TareqHasan {
@@ -66,10 +74,10 @@ public class TareqHasan {
     private String location   = "Comilla, Bangladesh 🇧🇩";
 
     private String[] currentFocus = {
-        "🔧 Building scalable & secure backend systems with Spring Boot",
-        "🐳 Containerizing and deploying apps with Docker on a VPS",
-        "📱 Building cross-platform mobile apps with Flutter",
-        "📊 Practicing DSA for strong engineering fundamentals",
+        "🔧 Building secure, scalable REST APIs with Spring Boot 3",
+        "🐳 Deploying end-to-end: Docker, PostgreSQL, Nginx & HTTPS on a VPS",
+        "📱 Building Flutter & React clients",
+        "📊 Practising DSA daily for strong fundamentals",
         "🏗️  Learning System Design for production-ready apps"
     };
 
@@ -83,36 +91,35 @@ public class TareqHasan {
 ---
 
 <a name="skills"></a>
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+ls+skills%2F)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+ls+skills%2F)](#)
 
 ```bash
-drwxr-xr-x  backend/      Java · Spring Boot 3 · Spring Security · JPA · REST APIs · OpenAPI
-drwxr-xr-x  auth/         JWT · Role-based access · BCrypt · OAuth2 · Google sign-in
-drwxr-xr-x  database/     PostgreSQL · MySQL · Flyway migrations · pg_dump backups
-drwxr-xr-x  devops/       Docker · Compose · Nginx reverse proxy · VPS · HTTPS · domains
-drwxr-xr-x  mobile/       Flutter · Dart · Riverpod · Firebase
-drwxr-xr-x  frontend/     React · Vite · TypeScript · Tailwind CSS
-drwxr-xr-x  integrations/ Cloudinary · BulkSMSBD (OTP) · SMTP email
-drwxr-xr-x  fundamentals/ Data Structures & Algorithms · System Design
+drwxr-xr-x  backend/       Java · Spring Boot · Spring Security · REST APIs · JPA / Hibernate · JWT Auth · OAuth2
+drwxr-xr-x  database/      PostgreSQL · MySQL · Flyway · Firebase
+drwxr-xr-x  devops/        Docker · Docker Compose · Nginx · Linux VPS · HTTPS · Maven · Prometheus · Grafana
+drwxr-xr-x  frontend/      Flutter · Dart · React · TypeScript · Tailwind CSS · HTML / CSS
+drwxr-xr-x  languages/     Java · C · C++ · Dart · TypeScript
+drwxr-xr-x  fundamentals/  DSA · System Design · OOP
+drwxr-xr-x  tools/         Git & GitHub · IntelliJ IDEA · Android Studio · Postman · Swagger · Cloudinary
 ```
 
 <div align="center">
 
 [![skills](https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker,nginx,linux,flutter,dart,react,ts,tailwind&perline=12&theme=dark)](#skills)
 
-[![tools](https://skillicons.dev/icons?i=firebase,aws,git,github,idea,androidstudio,postman,maven,c,cpp,html,css&perline=12&theme=dark)](#skills)
+[![tools](https://skillicons.dev/icons?i=firebase,aws,git,github,idea,androidstudio,postman,maven,prometheus,grafana,c,cpp,html,css&perline=14&theme=dark)](#skills)
 
 </div>
 
 ---
 
 <a name="projects"></a>
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+cd+projects%2F)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cd+projects%2F)](#)
 
-### `[1/3]` 🚌 [CoU Bus Tracker (CoU Jatra)](https://github.com/mdtareqhasan/cou-bus-tracker-api)
-`● LIVE IN PRODUCTION 🌐`
+### `[1/4]` 🚌 [CoU Bus Tracker (CoU Jatra)](https://github.com/mdtareqhasan/cou-bus-tracker-api)
+`● LIVE IN PRODUCTION 🌐` · Full-Stack Transport Platform · Comilla University
 
-> Real-time bus tracking & transport management system for Comilla University students, teachers and staff.
+> Real-time bus tracking & transport management for students, teachers and staff — deployed in production.
 
 <div align="center">
 
@@ -125,14 +132,13 @@ drwxr-xr-x  fundamentals/ Data Structures & Algorithms · System Design
 
 ```bash
 $ cat features.txt
-[✓] Flutter mobile app (Dart + Riverpod) — Bengali-first UI, schedules, notices & live tracking
-[✓] Spring Boot 3 REST API (Java 21) — Spring Security, JPA, Bean Validation, Springdoc OpenAPI
-[✓] JWT + role-based access (student / teacher / admin / super admin) + phone OTP verification
-[✓] React + Vite admin panel — buses, tracker links, schedules, notices & accounts
-[✓] PostgreSQL 16 with versioned Flyway migrations and pg_dump backups
-[✓] Dockerized — separate Compose setups for local dev and production
-[✓] VPS + Nginx with custom domains (api / admin / app subdomains) & HTTPS
-[✓] Cloudinary · BulkSMSBD (OTP) · SMTP email · Google sign-in
+[✓] Spring Boot 3 REST API (Java 21) — Spring Security, JPA, Bean Validation, OpenAPI docs
+[✓] JWT + role-based access (student, teacher, admin, super admin) with phone OTP verification
+[✓] Flutter app (Dart + Riverpod, Bengali-first UI) — schedules, notices & live tracking
+[✓] React + Vite admin panel for buses, schedules & notices
+[✓] PostgreSQL 16 + Flyway migrations, pg_dump backups
+[✓] Docker Compose (dev & prod), Nginx with custom subdomains & HTTPS on a VPS
+[✓] Integrations: Cloudinary, BulkSMSBD (OTP), SMTP email, Google sign-in
 
 $ echo $TECH
 Java 21 · Spring Boot · Flutter · React · PostgreSQL · Docker · Nginx · VPS
@@ -140,36 +146,70 @@ Java 21 · Spring Boot · Flutter · React · PostgreSQL · Docker · Nginx · V
 
 ---
 
-### `[2/3]` 🏥 [Medicare HMS](https://github.com/mdtareqhasan/Medicare_HMS)
-> Production-ready full-stack hospital management system powered by Groq AI (CureBot) — patients, doctors, appointments, prescriptions & billing with intelligent assistance.
+### `[2/4]` ⛽ [Fuel Supply Intelligence](https://github.com/mdtareqhasan/Fuel-Management-System)
+`● DEMO LIVE ON VPS 🌐` · Operator Platform · Full-Stack · Java 25 + Spring Boot 3
+
+> Explainable risk analysis, operator-approved decisions and resilient supply coordination for a simulated fuel network — built around the official BUP Fuel Supply Simulator.
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/system-architecture.svg" width="640" alt="System architecture">
+
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/station-inventory-console.png" width="315" alt="Station inventory console">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/risk-anomaly-summary.png" width="315" alt="Risk summary and anomaly flags">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/proposal-review-dialog.jpg" width="315" alt="Proposal review dialog">
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/grafana-overview-metrics.png" width="315" alt="Grafana metrics overview">
+
+</div>
 
 ```bash
 $ cat features.txt
-[✓] 🤖 CureBot — medical FAQs, appointment guidance & lab result explanations (Groq llama-3.1-8b-instant)
-[✓] 🩺 Full patient lifecycle — profiles, medical history, prescriptions & lab reports
-[✓] 👨‍⚕️ Doctor scheduling, conflict detection & specialization management
-[✓] 💊 Pharmacy inventory, dispensing workflow & prescription tracking
-[✓] 🧪 Lab test requests, sample tracking & result submission
-[✓] 🧾 Billing & invoicing in BDT (৳) with payment status tracking
-[✓] 📊 Analytics dashboard with real-time metrics & reports
-[✓] 🔐 JWT Auth with role-based access for 6 user types
+[✓] Turns simulator snapshots into station & depot risk, anomaly flags, forecasts and constraint-checked shipment proposals
+[✓] Operator-approved decisions — persisted, idempotent command flow + reconciliation with simulator state
+[✓] Resilience: circuit breaker, bounded retries, SSE refresh with REST polling fallback
+[✓] Survives a simulator outage without lying — console shows INVALID, refuses stale approvals, recovers on its own
+[✓] PostgreSQL 16 + Flyway — 5 tables with DB-enforced constraints (no duplicate commands, no over-shipping)
+[✓] Observability: Prometheus + Grafana dashboards, 8 alert rules as code
+[✓] 150+ backend tests · 31 frontend tests · CI with GitHub Actions
+[✓] Dockerized (6 Compose services) · VPS + Nginx + HTTPS · Basic Auth gated demo
 
 $ echo $TECH
-React 18 · TypeScript · Spring Boot 3.2 · Java 17 · MySQL 8+ · Groq AI · JWT · Tailwind CSS
+Java 25 · Spring Boot 3.5 · React 18 · TypeScript · Vite · PostgreSQL 16 · Flyway · Docker Compose · Prometheus · Grafana
 ```
 
 ---
 
-### `[3/3]` 📒 Smart Contact Manager
-> Secure and feature-rich contact management web application.
+### `[3/4]` 🏥 [Medicare HMS](https://github.com/mdtareqhasan/Medicare_HMS)
+`2025` · Hospital Management System · Full-Stack
+
+> Manages patients, doctors, appointments, prescriptions, lab tests, pharmacy and billing (BDT) in one platform.
 
 ```bash
 $ cat features.txt
-[✓] 🔐 Email/password signup with email verification link
-[✓] 🌐 Social login with Google & GitHub (OAuth2)
-[✓] 📸 Contact photos uploaded to AWS / Cloudinary
-[✓] 📧 Send emails with attachments directly from the app
-[✓] 📊 Export contacts to Excel, pagination, search & favorites
+[✓] 🤖 AI assistant "CureBot" (Groq LLM) — medical FAQs, appointment guidance & lab-result explanations
+[✓] 👨‍⚕️ Doctor scheduling with conflict detection
+[✓] 💊 Pharmacy inventory, dispensing & prescription tracking
+[✓] 🧪 Lab test requests, sample tracking & results
+[✓] 🧾 Billing & invoicing in BDT (৳)
+[✓] 📊 Analytics dashboard
+[✓] 🔐 JWT auth with 6 user roles
+
+$ echo $TECH
+React 18 · TypeScript · Spring Boot 3.2 · Java 17 · MySQL · Groq AI · Tailwind CSS
+```
+
+---
+
+### `[4/4]` 📒 [Smart Contact Manager](https://github.com/mdtareqhasan)
+`2024` · Web Application · Full-Stack
+
+```bash
+$ cat features.txt
+[✓] 🔐 Email signup with verification link
+[✓] 🌐 Google & GitHub social login (OAuth2)
+[✓] 📸 Contact photo upload (AWS / Cloudinary)
+[✓] 📧 Send emails with attachments
+[✓] 📊 Excel export, search, pagination & favorites
 
 $ echo $TECH
 Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · AWS · Cloudinary
@@ -177,47 +217,60 @@ Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · AWS · Cloudinary
 
 ---
 
+<a name="education"></a>
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+education.txt)](#)
+
+```bash
+B.Sc. in Computer Science & Engineering
+Comilla University
+CGPA   : 3.54 / 4.00
+Period : 2023 – 2027 (Running)
+```
+
+---
+
 <a name="stats"></a>
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+git+stats)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+git+stats)](#)
 
 <div align="center">
 
-![Tareq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtareqhasan&show_icons=true&theme=dark&bg_color=0d1117&title_color=00FF88&icon_color=00FF88&text_color=FFFFFF&border_color=00FF88&hide_border=false)
+![Tareq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mdtareqhasan&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtareqhasan&layout=compact&theme=tokyonight&hide_border=true&border_radius=10)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mdtareqhasan&layout=compact&theme=dark&bg_color=0d1117&title_color=00FF88&text_color=FFFFFF&border_color=00FF88)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/mdtareqhasan)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=dark&background=0d1117&ring=00FF88&fire=00FF00&currStreakLabel=00FF88&border=00FF88)](https://github.com/mdtareqhasan)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdtareqhasan&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=ffffff&area=true&area_color=7aa2f7&hide_border=true)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdtareqhasan&bg_color=0d1117&color=00FF88&line=00FF88&point=FFFFFF&area=true&area_color=00FF88&hide_border=true)
+![Trophies](https://github-profile-trophy.vercel.app/?username=mdtareqhasan&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=7&margin-w=8)
 
 </div>
 
 ---
 
 <a name="achievements"></a>
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+cat+achievements.log)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+achievements.log)](#)
 
 ```bash
-[2026] 🌐 Deployed a live production system — CoU Bus Tracker on VPS with Docker, Nginx & PostgreSQL
-[2026] 🥇 HackFusion 2026 — Participated at Leading University, Sylhet
-[----] 📝 System Design Notes — structured PDF: Scalability, CAP Theorem, Microservices & more
-[2023] 🎓 Started CSE at Comilla University
-[now ] 💡 Learning DSA & System Design
-[now ] 🤝 Open to Work — internships, part-time & collaboration
+[2026] 🌐 Deployed a live production system (CoU Bus Tracker) on VPS with Docker, Nginx & PostgreSQL
+[2026] ⛽ Fuel Supply Intelligence — reviewer demo live on VPS with HTTPS, Prometheus & Grafana
+[2026] 🥇 HackFusion 2026 — participant, Leading University, Sylhet
+[----] 📝 System Design notes (PDF): Scalability, CAP Theorem, Microservices & more
+[now ] 📊 Actively practising DSA for strong fundamentals
 ```
 
 ---
 
 <a name="contact"></a>
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+.%2Fcontact.sh)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+.%2Fcontact.sh)](#)
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-md--tareq--hasan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-tareq-hasan-801801343/)
-[![GitHub](https://img.shields.io/badge/GitHub-mdtareqhasan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdtareqhasan)
+[![Email](https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-bb9af7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26)](mailto:hasantareqoishi@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-md--tareq--hasan-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26)](https://www.linkedin.com/in/md-tareq-hasan-801801343/)
+[![GitHub](https://img.shields.io/badge/GitHub-mdtareqhasan-9ece6a?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26)](https://github.com/mdtareqhasan)
 
-[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1500&color=00FF88&center=true&vCenter=true&repeat=true&width=700&height=32&lines=tareq%40portfolio%3A~%24+echo+%22Still+learning.+Still+building.%22;Still+learning.+Still+building.;tareq%40portfolio%3A~%24+_)](#)
+[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1500&color=bb9af7&background=1a1b26&center=true&vCenter=true&repeat=true&width=700&height=40&lines=tareq%40portfolio%3A~%24+echo+%22Still+learning.+Still+building.%22;Still+learning.+Still+building.;tareq%40portfolio%3A~%24+_)](#)
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:0d1117&height=110&section=footer&animation=twinkling)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:3d59a1,100:1a1b26&height=120&section=footer&animation=fadeIn)
 
 </div>
