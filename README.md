@@ -1,6 +1,8 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF88&center=true&vCenter=true&width=820&height=45&duration=3000&lines=%3E_+tareq%40portfolio%3A~%24+whoami;Md.+Tareq+Hasan+%E2%80%94+Backend+Developer;Java+%26+Spring+Boot+%7C+Docker+%7C+Nginx+%7C+VPS;Flutter+%7C+React+%7C+PostgreSQL;Still+learning.+Still+building.)](https://git.io/typing-svg)
+![header](https://capsule-render.vercel.app/api?type=rect&height=110&color=0:0d1117,100:00FF88&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=00FF88&fontSize=34&fontAlign=50&fontAlignY=55&animation=twinkling&stroke=00FF88&strokeWidth=1)
+
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=00FF88&center=true&vCenter=true&repeat=true&width=820&height=50&lines=tareq%40portfolio%3A~%24+whoami;Md.+Tareq+Hasan;Backend+Developer+%7C+Java+%26+Spring+Boot;Docker+%7C+VPS+Deployment+%7C+Nginx;Flutter+%7C+React+%7C+PostgreSQL;DSA+%26+System+Design+Learner;tareq%40portfolio%3A~%24+.%2Fopen_to_collaborate.sh)](#)
 
 ```
 ████████╗ █████╗ ██████╗ ███████╗ ██████╗ 
@@ -21,46 +23,39 @@
 
 ![status](https://img.shields.io/badge/status-open__to__work-00FF88?style=flat-square&labelColor=0d1117)
 ![location](https://img.shields.io/badge/location-Comilla%2C_BD-00FF88?style=flat-square&labelColor=0d1117)
+![uni](https://img.shields.io/badge/CSE-Comilla_University-00FF88?style=flat-square&labelColor=0d1117)
 [![Profile Views](https://komarev.com/ghpvc/?username=mdtareqhasan&color=00FF88&style=flat-square&label=VIEWS&labelColor=0d1117)](https://github.com/mdtareqhasan)
 
 </div>
 
-<table>
-<tr>
-<td width="260" align="center" valign="top">
+---
 
-<img src="assets/profile.jpg" width="240" alt="Md. Tareq Hasan">
-
-</td>
-<td valign="top">
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=500&color=00FF88&center=false&vCenter=true&repeat=true&width=620&height=30&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+16+...;%5B+OK+%5D+Docker+daemon+is+running+...;%5B+OK+%5D+Nginx+reverse+proxy+online+...;%5B+..+%5D+Compiling+dreams+into+production+...;%5B+OK+%5D+System+ready.+Welcome%21)](#)
 
 ```bash
 tareq@portfolio:~$ neofetch
 
-  OS ........... Comilla, Bangladesh 🇧🇩
-  Host ......... Comilla University (CSE 2023–2027)
-  Role ......... Backend Developer
-  Stack ........ Java · Spring Boot · PostgreSQL
-  DevOps ....... Docker · Nginx · Linux VPS
-  Mobile ....... Flutter · Dart · Riverpod
-  Web .......... React · TypeScript · Tailwind
-  Learning ..... DSA · System Design
-  Status ....... ● Open to Work
+  ████████╗      OS ........... Comilla, Bangladesh 🇧🇩
+  ╚══██╔══╝      Host ......... Comilla University (CSE 2023–2027)
+     ██║         Role ......... Backend Developer
+     ██║         Stack ........ Java · Spring Boot · PostgreSQL
+     ██║         DevOps ....... Docker · Nginx · Linux VPS
+     ╚═╝         Mobile ....... Flutter · Dart · Riverpod
+                 Web .......... React · TypeScript · Tailwind
+                 Learning ..... DSA · System Design
+                 Status ....... ● Open to Work
 ```
 
-</td>
-</tr>
-</table>
+---
+
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+ls+~%2Fnavigation)](#)
+
+[`about`](#about) · [`skills`](#skills) · [`projects`](#projects) · [`stats`](#stats) · [`achievements`](#achievements) · [`contact`](#contact)
 
 ---
 
-### `~$ ls ~/navigation`
-
-[`about`](#-cat-aboutmd) · [`skills`](#-ls-skills) · [`projects`](#-cd-projects) · [`stats`](#-git-stats) · [`achievements`](#-cat-achievementslog) · [`contact`](#-contact)
-
----
-
-## `~$ cat about.md`
+<a name="about"></a>
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+cat+about.md)](#)
 
 ```java
 public class TareqHasan {
@@ -87,75 +82,35 @@ public class TareqHasan {
 
 ---
 
-## `~$ ls skills/`
+<a name="skills"></a>
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+ls+skills%2F)](#)
 
 ```bash
-drwxr-xr-x  backend/      Java · Spring Boot 3 · Spring Security · JPA · REST APIs · Bean Validation · OpenAPI
+drwxr-xr-x  backend/      Java · Spring Boot 3 · Spring Security · JPA · REST APIs · OpenAPI
 drwxr-xr-x  auth/         JWT · Role-based access · BCrypt · OAuth2 · Google sign-in
 drwxr-xr-x  database/     PostgreSQL · MySQL · Flyway migrations · pg_dump backups
-drwxr-xr-x  devops/       Docker · Docker Compose · Nginx reverse proxy · VPS · HTTPS · custom domains
+drwxr-xr-x  devops/       Docker · Compose · Nginx reverse proxy · VPS · HTTPS · domains
 drwxr-xr-x  mobile/       Flutter · Dart · Riverpod · Firebase
 drwxr-xr-x  frontend/     React · Vite · TypeScript · Tailwind CSS
 drwxr-xr-x  integrations/ Cloudinary · BulkSMSBD (OTP) · SMTP email
 drwxr-xr-x  fundamentals/ Data Structures & Algorithms · System Design
 ```
 
-<details>
-<summary><code>$ cat tech_stack.badges</code></summary>
+<div align="center">
 
-<br>
+[![skills](https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker,nginx,linux,flutter,dart,react,ts,tailwind&perline=12&theme=dark)](#skills)
 
-**Languages & Frameworks**
+[![tools](https://skillicons.dev/icons?i=firebase,aws,git,github,idea,androidstudio,postman,maven,c,cpp,html,css&perline=12&theme=dark)](#skills)
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
-
-**Database & Cloud**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-
-**DevOps & Deployment**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_VPS-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-
-**Tools & Platforms**
-
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![OAuth2](https://img.shields.io/badge/OAuth2-EB5424?style=flat-square&logo=auth0&logoColor=white)
-
-</details>
+</div>
 
 ---
 
-## `~$ cd projects/`
+<a name="projects"></a>
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+cd+projects%2F)](#)
 
 ### `[1/3]` 🚌 [CoU Bus Tracker (CoU Jatra)](https://github.com/mdtareqhasan/cou-bus-tracker-api)
-`LIVE IN PRODUCTION 🌐`
+`● LIVE IN PRODUCTION 🌐`
 
 > Real-time bus tracking & transport management system for Comilla University students, teachers and staff.
 
@@ -222,7 +177,8 @@ Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · AWS · Cloudinary
 
 ---
 
-## `~$ git stats`
+<a name="stats"></a>
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+git+stats)](#)
 
 <div align="center">
 
@@ -232,11 +188,14 @@ Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · AWS · Cloudinary
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=dark&background=0d1117&ring=00FF88&fire=00FF00&currStreakLabel=00FF88&border=00FF88)](https://github.com/mdtareqhasan)
 
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mdtareqhasan&bg_color=0d1117&color=00FF88&line=00FF88&point=FFFFFF&area=true&area_color=00FF88&hide_border=true)
+
 </div>
 
 ---
 
-## `~$ cat achievements.log`
+<a name="achievements"></a>
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+cat+achievements.log)](#)
 
 ```bash
 [2026] 🌐 Deployed a live production system — CoU Bus Tracker on VPS with Docker, Nginx & PostgreSQL
@@ -249,19 +208,16 @@ Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · AWS · Cloudinary
 
 ---
 
-## `~$ ./contact.sh`
+<a name="contact"></a>
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=200&color=00FF88&center=false&vCenter=true&repeat=false&width=520&height=34&lines=~%24+.%2Fcontact.sh)](#)
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-md--tareq--hasan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-tareq-hasan-801801343/)
 [![GitHub](https://img.shields.io/badge/GitHub-mdtareqhasan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mdtareqhasan)
 
-```bash
-tareq@portfolio:~$ echo "Still learning. Still building."
-Still learning. Still building.
-tareq@portfolio:~$ █
-```
+[![t](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=1500&color=00FF88&center=true&vCenter=true&repeat=true&width=700&height=32&lines=tareq%40portfolio%3A~%24+echo+%22Still+learning.+Still+building.%22;Still+learning.+Still+building.;tareq%40portfolio%3A~%24+_)](#)
 
-![Wave](https://capsule-render.vercel.app/api?type=waving&color=00FF88&height=100&section=footer&fontColor=000000)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:0d1117&height=110&section=footer&animation=twinkling)
 
 </div>
