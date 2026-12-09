@@ -1,11 +1,15 @@
-<p>
-<code>~/mdtareqhasan</code> &nbsp;·&nbsp;
-<a href="#about">about</a> ·
-<a href="#skills">skills</a> ·
-<a href="#projects">projects</a> ·
-<a href="#education">education</a> ·
-<a href="#contact">contact</a>
-</p>
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                    tareq@github  ::  README                     -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+```console
+tareq@github:~$ ./boot.sh
+
+  [ OK ] Loading profile ......... mdtareqhasan
+  [ OK ] Mounting stack .......... Java · Spring Boot · Docker
+  [ OK ] Starting services ....... postgres · nginx · grafana
+  [ OK ] Health check ........... ● all systems operational
+```
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1400&color=7aa2f7&background=1a1b26&center=false&vCenter=true&repeat=true&width=560&height=36&lines=%E2%9D%AF+whoami;Backend+Developer+%C2%B7+Java+%26+Spring+Boot;Build+%C2%B7+Deploy+%C2%B7+Monitor;Docker+%C2%B7+Nginx+%C2%B7+VPS+%C2%B7+HTTPS;DSA+%26+System+Design+%E2%80%94+learning+daily" alt="❯ whoami">
 
@@ -19,37 +23,73 @@ I build REST APIs, then deploy and monitor them on a Linux VPS — with Docker, 
 
 [GitHub](https://github.com/mdtareqhasan) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/md-tareq-hasan-801801343/) &nbsp;·&nbsp; [Email](mailto:hasantareqoishi@gmail.com)
 
-<table>
-<tr>
-<td align="center"><b>4</b><br><sub>PROJECTS</sub></td>
-<td align="center"><b>2</b><br><sub>VPS DEPLOYMENTS</sub></td>
-<td align="center"><b>3.54</b><br><sub>CGPA / 4.00</sub></td>
-</tr>
-</table>
+```console
+tareq@github:~$ tareq --stats
+
+┌────────────────────────────────┐
+│  projects ............ 4       │
+│  vps deployments ..... 2       │
+│  cgpa ................ 3.54    │
+│  location ............ BD      │
+│  status .............. open    │
+└────────────────────────────────┘
+```
+
+```console
+tareq@github:~$ ls -1 ./sections
+```
+
+<p>
+<a href="#about">about</a> ·
+<a href="#skills">skills</a> ·
+<a href="#projects">projects</a> ·
+<a href="#education">education</a> ·
+<a href="#stats">github</a> ·
+<a href="#achievements">achievements</a> ·
+<a href="#contact">contact</a>
+</p>
 
 &nbsp;
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                            ABOUT                                -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 <a name="about"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20about&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="about" width="100%">
+```console
+tareq@github:~$ cat about.md
+```
 
 I'm a CSE student at Comilla University focused on backend engineering. I build secure REST APIs with **Java and Spring Boot**, work with **PostgreSQL** and **MySQL**, and have deployed real applications end-to-end using **Docker, Docker Compose, a Linux VPS, Nginx and HTTPS**. I also build **Flutter** and **React** clients, and I'm actively practising **DSA** and learning **System Design**.
 
-- 🔧 **Build** — REST APIs, authentication, database design
-- 🐳 **Deploy** — containers, reverse proxy, HTTPS, monitoring
-- 📊 **Learn** — DSA and System Design, to build things that last
+```console
+❯ ./workflow
+
+  [ build ]  ── REST APIs · authentication · database design
+  [ ship  ]  ── containers · reverse proxy · HTTPS · monitoring
+  [ learn ]  ── DSA · System Design  →  things that last
+```
 
 &nbsp;
 
-<a name="skills"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20skills&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="skills" width="100%">
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                            SKILLS                               -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-| Area | Stack |
-|:--|:--|
-| **Backend** | Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST API · JWT · OAuth2 |
-| **Database** | PostgreSQL · MySQL · Firebase · Flyway |
-| **DevOps** | Docker · Docker Compose · Linux · Nginx · VPS Deployment · HTTPS · Prometheus · Grafana |
-| **Frontend & Mobile** | React · TypeScript · Tailwind CSS · Flutter · Dart |
-| **Fundamentals** | DSA · OOP · System Design |
+<a name="skills"></a>
+```console
+tareq@github:~$ cat skills.yml
+```
+
+```yaml
+backend:   [ Java, Spring Boot, Spring Security, Spring Data JPA,
+             Hibernate, REST API, JWT, OAuth2 ]
+database:  [ PostgreSQL, MySQL, Firebase, Flyway ]
+devops:    [ Docker, Docker Compose, Linux, Nginx, VPS,
+             HTTPS, Prometheus, Grafana ]
+frontend:  [ React, TypeScript, Tailwind CSS, Flutter, Dart ]
+fundamentals: [ DSA, OOP, System Design ]
+```
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,nginx,linux,react,flutter,grafana&perline=9&theme=dark" alt="Core technologies">
@@ -57,16 +97,36 @@ I'm a CSE student at Comilla University focused on backend engineering. I build 
 
 &nbsp;
 
-<a name="projects"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20projects&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="projects" width="100%">
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                          PROJECTS                               -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
+<a name="projects"></a>
+```console
+tareq@github:~$ tree ./projects --depth 1
+
+projects/
+├── cou-bus-tracker/          ● production
+├── fuel-supply-intelligence/ ● vps demo
+├── medicare-hms/             ● full-stack
+└── smart-contact-manager/    ● web app
+```
+
+---
+
+```console
+❯ cd ./projects/cou-bus-tracker && cat README.md
+```
 
 ### 🚌 CoU Bus Tracker (CoU Jatra)
 `● Deployed in production` &nbsp; Java 21
 
 A transport platform for Comilla University students, teachers and staff, with live bus tracking.
 
-**Stack:** Spring Boot · Spring Security · JWT · PostgreSQL · Flyway · Flutter · React · Docker Compose · Nginx
+```console
+stack:  Spring Boot · Spring Security · JWT · PostgreSQL · Flyway
+        Flutter · React · Docker Compose · Nginx
+```
 
 - REST API secured with Spring Security, JWT and role-based access (student, teacher, admin, super admin)
 - Phone OTP and Google sign-in integrations
@@ -84,12 +144,19 @@ A transport platform for Comilla University students, teachers and staff, with l
 
 ---
 
+```console
+❯ cd ./projects/fuel-supply-intelligence && cat README.md
+```
+
 ### ⛽ Fuel Supply Intelligence
 `● Reviewer demo on VPS (access-gated)` &nbsp; Java 25
 
 An operator platform that turns simulator snapshots into risk analysis, forecasts and shipment proposals that a human must approve.
 
-**Stack:** Spring Boot 3.5 · React · TypeScript · PostgreSQL 16 · Flyway · Prometheus · Grafana · Docker Compose · Nginx
+```console
+stack:  Spring Boot 3.5 · React · TypeScript · PostgreSQL 16
+        Flyway · Prometheus · Grafana · Docker Compose · Nginx
+```
 
 - Explainable risk analysis, forecasting and rule-based anomaly detection
 - Operator-approved decisions through a persisted, idempotent command flow
@@ -108,12 +175,19 @@ An operator platform that turns simulator snapshots into risk analysis, forecast
 
 ---
 
+```console
+❯ cd ./projects/medicare-hms && cat README.md
+```
+
 ### 🏥 Medicare HMS
 `● 2025 · Full-stack` &nbsp; Java 17
 
 A hospital management system covering patients, doctors, pharmacy, laboratory and billing, with an AI assistant.
 
-**Stack:** Spring Boot 3.2 · React 18 · TypeScript · MySQL · Tailwind CSS · Groq AI · JWT
+```console
+stack:  Spring Boot 3.2 · React 18 · TypeScript · MySQL
+        Tailwind CSS · Groq AI · JWT
+```
 
 - Patient records, doctor scheduling with conflict detection
 - Pharmacy inventory and laboratory test workflow
@@ -132,12 +206,19 @@ A hospital management system covering patients, doctors, pharmacy, laboratory an
 
 ---
 
+```console
+❯ cd ./projects/smart-contact-manager && cat README.md
+```
+
 ### 📒 Smart Contact Manager
 `● 2024 · Web application`
 
 A contact management web app with social login and email features.
 
-**Stack:** Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · Cloudinary · AWS
+```console
+stack:  Java · Spring Boot · MySQL · Thymeleaf
+        OAuth2 · Cloudinary · AWS
+```
 
 - Email signup with a verification link
 - Google and GitHub login (OAuth2)
@@ -149,16 +230,31 @@ A contact management web app with social login and email features.
 
 &nbsp;
 
-<a name="education"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20education&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="education" width="100%">
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                          EDUCATION                              -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-**B.Sc. in Computer Science & Engineering** — Comilla University
-2023 – 2027 (Running) · CGPA **3.54 / 4.00**
+<a name="education"></a>
+```console
+tareq@github:~$ cat education.log
+```
+
+```console
+[ 2023 – 2027 ]  B.Sc. in Computer Science & Engineering
+                 Comilla University
+                 status: running        cgpa: 3.54 / 4.00
+```
 
 &nbsp;
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                          GITHUB STATS                           -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 <a name="stats"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20github&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="github" width="100%">
+```console
+tareq@github:~$ gh stats --user mdtareqhasan
+```
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak">
@@ -175,24 +271,56 @@ A contact management web app with social login and email features.
 
 &nbsp;
 
-<a name="achievements"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20achievements&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="achievements" width="100%">
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                        ACHIEVEMENTS                             -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-- 🌐 **CoU Bus Tracker** — deployed to production on a VPS
-- ⛽ **Fuel Supply Intelligence** — reviewer demo live on a VPS with HTTPS
-- 🥇 **HackFusion 2026** — participant, Leading University, Sylhet
-- 📊 **DSA & System Design** — ongoing practice (includes a System Design notes PDF)
+<a name="achievements"></a>
+```console
+tareq@github:~$ cat achievements.md
+```
+
+```console
+✅  CoU Bus Tracker            deployed to production on a VPS
+✅  Fuel Supply Intelligence   reviewer demo live on VPS with HTTPS
+🥇  HackFusion 2026            participant · Leading University, Sylhet
+📊  DSA & System Design        ongoing practice (notes PDF included)
+```
 
 &nbsp;
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                           CONTACT                               -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 <a name="contact"></a>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=44&color=1a1b26&text=%E2%9D%AF%20contact&fontColor=bb9af7&fontSize=20&fontAlign=9&fontAlignY=52" alt="contact" width="100%">
+```console
+tareq@github:~$ cat contact.txt
+```
+
+```console
+email     hasantareqoishi@gmail.com
+linkedin  /in/md-tareq-hasan-801801343
+github    /mdtareqhasan
+```
 
 <p align="center">
 <a href="mailto:hasantareqoishi@gmail.com"><img src="https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-bb9af7?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1b26" alt="Email"></a>
 <a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/"><img src="https://img.shields.io/badge/LinkedIn-md--tareq--hasan-7aa2f7?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn"></a>
 <a href="https://github.com/mdtareqhasan"><img src="https://img.shields.io/badge/GitHub-mdtareqhasan-9ece6a?style=flat-square&logo=github&logoColor=white&labelColor=1a1b26" alt="GitHub"></a>
 </p>
+
+&nbsp;
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                            FOOTER                               -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+```console
+tareq@github:~$ exit
+logout
+Connection to github.com closed.
+```
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=2000&color=bb9af7&background=1a1b26&center=true&vCenter=true&repeat=true&width=560&height=36&lines=%E2%9D%AF+echo+%22Still+learning.+Still+building.%22;%E2%9D%AF+_" alt="Still learning. Still building.">
