@@ -1,285 +1,249 @@
+
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=650&height=45&lines=Md.+Tareq+Hasan;Backend+Developer+%7C+Java+%26+Spring+Boot;Building+%E2%80%A2+Deploying+%E2%80%A2+Learning" />
 
+**Backend Developer · Java & Spring Boot**
 
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=7aa2f7&background=1a1b26&center=true&vCenter=true&repeat=true&width=820&height=56&lines=tareq%40portfolio%3A~%24+whoami;Md.+Tareq+Hasan;Backend+Developer+%7C+Java+%26+Spring+Boot;Docker+%26+VPS+Deployment+%7C+Nginx+%7C+HTTPS;Flutter+%7C+React+%7C+PostgreSQL;DSA+%26+System+Design+%E2%80%94+practising+daily;tareq%40portfolio%3A~%24+.%2Fopen_to_collaborate.sh)](#)
+Building reliable backend systems and deploying real-world applications.
 
-```
-████████╗ █████╗ ██████╗ ███████╗ ██████╗ 
-╚══██╔══╝██╔══██╗██╔══██╗██╔════╝██╔═══██╗
-   ██║   ███████║██████╔╝█████╗  ██║   ██║
-   ██║   ██╔══██║██╔══██╗██╔══╝  ██║▄▄ ██║
-   ██║   ██║  ██║██║  ██║███████╗╚██████╔╝
-   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝ ╚══▀▀═╝ 
-                                          
-██╗  ██╗ █████╗ ███████╗ █████╗ ███╗   ██╗
-██║  ██║██╔══██╗██╔════╝██╔══██╗████╗  ██║
-███████║███████║███████╗███████║██╔██╗ ██║
-██╔══██║██╔══██║╚════██║██╔══██║██║╚██╗██║
-██║  ██║██║  ██║███████║██║  ██║██║ ╚████║
-╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝
-                                          
-```
-
-![status](https://img.shields.io/badge/status-open__to__work-9ece6a?style=for-the-badge&labelColor=1a1b26)
-![uni](https://img.shields.io/badge/CSE-Comilla_University-7aa2f7?style=for-the-badge&labelColor=1a1b26)
-![loc](https://img.shields.io/badge/Comilla-Bangladesh-bb9af7?style=for-the-badge&labelColor=1a1b26)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=mdtareqhasan&color=7aa2f7&style=flat-square&label=PROFILE+VIEWS&labelColor=1a1b26)](https://github.com/mdtareqhasan)
+[![Open to Work](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-9ece6a?style=flat-square&labelColor=1a1b26)](#contact)
+[![GitHub](https://img.shields.io/badge/GitHub-mdtareqhasan-7aa2f7?style=flat-square&logo=github&logoColor=white&labelColor=1a1b26)](https://github.com/mdtareqhasan)
+[![Location](https://img.shields.io/badge/LOCATION-Bangladesh-bb9af7?style=flat-square&labelColor=1a1b26)](#)
 
 </div>
 
 ---
 
+## `~/about`
+
+```bash
+tareq@dev:~$ whoami
+
+Name       : Md. Tareq Hasan
+Role       : Backend Developer
+University : Comilla University
+Department : Computer Science & Engineering
+CGPA       : 3.54 / 4.00
+Location   : Bangladesh 🇧🇩
+
+Primary    : Java 21 · Spring Boot 3
+Database   : PostgreSQL · MySQL
+DevOps     : Docker · Linux VPS · Nginx · HTTPS
+Frontend   : React · TypeScript
+Mobile     : Flutter · Dart
+
+tareq@dev:~$ cat objective.txt
+
+Build reliable backend systems, understand software
+architecture, and turn ideas into production-ready
+applications.
+```
+
+## `~/current-focus`
+
+- Building secure REST APIs with Spring Boot.
+- Database design, optimization and transaction management.
+- Docker-based deployment and Linux server management.
+- Learning System Design and distributed systems.
+- Practising DSA and improving problem-solving skills.
+
+## `~/tech-stack`
+
+**Backend**
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,maven" />
+</p>
+
+`Java` `Spring Boot` `Spring Security` `Hibernate` `JPA` `REST API` `JWT` `OAuth2`
+
+**Database & Storage**
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase" />
+</p>
+
+`PostgreSQL` `MySQL` `Firebase` `Flyway`
+
+**DevOps & Infrastructure**
+<p>
+<img src="https://skillicons.dev/icons?i=docker,linux,nginx,prometheus,grafana" />
+</p>
+
+`Docker` `Docker Compose` `Linux VPS` `Nginx` `HTTPS` `Prometheus` `Grafana`
+
+**Frontend & Mobile**
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind,flutter,dart" />
+</p>
+
+`React` `TypeScript` `Tailwind CSS` `Flutter` `Dart`
+
+**Tools & Fundamentals**
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,idea,postman,cpp,c" />
+</p>
+
+`Git` `GitHub` `IntelliJ IDEA` `Postman` `OOP` `DSA` `System Design`
+
+---
+
+## `~/projects`
+
+### 01. CoU Bus Tracker — CoU Jatra
+
+**Production Deployed · Full-Stack Platform**
+
+[Repository →](https://github.com/mdtareqhasan/cou-bus-tracker-api)
+
+An unofficial transport management and live bus tracking platform for Comilla University students, teachers and staff.
+
 <div align="center">
-
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=500&color=9ece6a&background=1a1b26&center=false&vCenter=true&repeat=true&width=640&height=40&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+16+...;%5B+OK+%5D+Docker+daemon+is+running+...;%5B+OK+%5D+Nginx+%2B+HTTPS+online+...;%5B+..+%5D+Compiling+dreams+into+production+...;%5B+OK+%5D+System+ready.+Welcome%21)](#)
-
+<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/home_page.jpeg" width="30%" />
+<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/bus_schedule_page.jpeg" width="30%" />
+<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/bus_location_view.jpeg" width="30%" />
 </div>
 
-```bash
-tareq@portfolio:~$ neofetch
+**Engineering Highlights**
 
-  ████████╗      OS ........... Comilla, Bangladesh 🇧🇩
-  ╚══██╔══╝      Host ......... Comilla University — B.Sc. CSE (2023–2027)
-     ██║         CGPA ......... 3.54 / 4.00
-     ██║         Role ......... Backend Developer
-     ██║         Stack ........ Java 21 · Spring Boot 3 · PostgreSQL
-     ╚═╝         DevOps ....... Docker · Nginx · Linux VPS · HTTPS
-                 Mobile ....... Flutter · Dart · Riverpod
-                 Web .......... React · TypeScript · Tailwind
-                 Practising ... DSA · System Design (daily)
-                 Status ....... ● Open to internships, part-time & collaboration
-```
+- Spring Boot REST API with Java 21.
+- JWT authentication and role-based authorization.
+- Flutter mobile application with Riverpod.
+- React admin dashboard.
+- PostgreSQL, Flyway and database backups.
+- Docker Compose, Linux VPS and Nginx.
+- Custom subdomains and HTTPS.
+- OTP and Google authentication integrations.
+
+`Java 21` `Spring Boot` `Flutter` `React` `PostgreSQL` `Docker`
 
 ---
 
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+ls+~%2Fnavigation)](#)
+### 02. Fuel Supply Intelligence
 
-[`about`](#about) · [`skills`](#skills) · [`projects`](#projects) · [`education`](#education) · [`stats`](#stats) · [`achievements`](#achievements) · [`contact`](#contact)
+**Live Demo · Full-Stack Operator Platform**
 
----
+[Repository →](https://github.com/mdtareqhasan/Fuel-Management-System)
 
-<a name="about"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+about.md)](#)
-
-> CSE student at Comilla University focused on backend engineering. I build secure, scalable REST APIs with **Java 21 & Spring Boot 3**, and I have deployed a **live production system end-to-end** — Docker, PostgreSQL, Nginx and HTTPS on a VPS. I also build mobile (Flutter) and web (React) clients, and practise DSA & System Design daily.
-
-```java
-public class TareqHasan {
-
-    private String name       = "Md. Tareq Hasan";
-    private String role       = "Backend Developer (Java & Spring Boot)";
-    private String university = "Comilla University — CSE (2023–2027)";
-    private String location   = "Comilla, Bangladesh 🇧🇩";
-
-    private String[] currentFocus = {
-        "🔧 Building secure, scalable REST APIs with Spring Boot 3",
-        "🐳 Deploying end-to-end: Docker, PostgreSQL, Nginx & HTTPS on a VPS",
-        "📱 Building Flutter & React clients",
-        "📊 Practising DSA daily for strong fundamentals",
-        "🏗️  Learning System Design for production-ready apps"
-    };
-
-    public String getGoal() {
-        return "Grow into a strong backend engineer capable of " +
-               "designing, deploying and maintaining reliable, scalable systems.";
-    }
-}
-```
-
----
-
-<a name="skills"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+ls+skills%2F)](#)
-
-```bash
-drwxr-xr-x  backend/       Java · Spring Boot · Spring Security · REST APIs · JPA / Hibernate · JWT Auth · OAuth2
-drwxr-xr-x  database/      PostgreSQL · MySQL · Flyway · Firebase
-drwxr-xr-x  devops/        Docker · Docker Compose · Nginx · Linux VPS · HTTPS · Maven · Prometheus · Grafana
-drwxr-xr-x  frontend/      Flutter · Dart · React · TypeScript · Tailwind CSS · HTML / CSS
-drwxr-xr-x  languages/     Java · C · C++ · Dart · TypeScript
-drwxr-xr-x  fundamentals/  DSA · System Design · OOP
-drwxr-xr-x  tools/         Git & GitHub · IntelliJ IDEA · Android Studio · Postman · Swagger · Cloudinary
-```
+An intelligent fuel supply coordination platform featuring explainable risk analysis, anomaly detection, forecasting and operator-approved decisions.
 
 <div align="center">
-
-[![skills](https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker,nginx,linux,flutter,dart,react,ts,tailwind&perline=12&theme=dark)](#skills)
-
-[![tools](https://skillicons.dev/icons?i=firebase,aws,git,github,idea,androidstudio,postman,maven,prometheus,grafana,c,cpp,html,css&perline=14&theme=dark)](#skills)
-
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/station-inventory-console.png" width="45%" />
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/risk-anomaly-summary.png" width="45%" />
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/grafana-overview-metrics.png" width="45%" />
 </div>
 
+**Engineering Highlights**
+
+- Explainable risk analysis and anomaly detection.
+- Forecasting and constraint-checked shipment proposals.
+- Operator-approved, idempotent command processing.
+- Circuit breaker and bounded retry mechanisms.
+- PostgreSQL and Flyway migrations.
+- Prometheus metrics and Grafana dashboards.
+- Automated backend and frontend testing.
+- Docker Compose and VPS deployment.
+
+`Java 25` `Spring Boot 3` `React` `TypeScript` `PostgreSQL` `Docker` `Prometheus` `Grafana`
+
 ---
 
-<a name="projects"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cd+projects%2F)](#)
+### 03. Medicare HMS
 
-### `[1/4]` 🚌 [CoU Bus Tracker (CoU Jatra)](https://github.com/mdtareqhasan/cou-bus-tracker-api)
-`● LIVE IN PRODUCTION 🌐` · Full-Stack Transport Platform · Comilla University
+**Hospital Management System · Full-Stack**
 
-> Real-time bus tracking & transport management for students, teachers and staff — deployed in production.
+[Repository →](https://github.com/mdtareqhasan/Medicare_HMS)
+
+A hospital management platform for handling patients, doctors, appointments, prescriptions, laboratory tests, pharmacy and billing.
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/home_page.jpeg" width="140" alt="Home">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/bus_schedule_page.jpeg" width="140" alt="Schedule">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/bus_location_view.jpeg" width="140" alt="Live tracking">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/cou-bus-tracker-api/main/kubi_jatra_images_api/otp_page.jpeg" width="140" alt="OTP">
-
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/dashboard-dark.png" width="45%" />
+<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/appointment-booking.png" width="45%" />
 </div>
 
-```bash
-$ cat features.txt
-[✓] Spring Boot 3 REST API (Java 21) — Spring Security, JPA, Bean Validation, OpenAPI docs
-[✓] JWT + role-based access (student, teacher, admin, super admin) with phone OTP verification
-[✓] Flutter app (Dart + Riverpod, Bengali-first UI) — schedules, notices & live tracking
-[✓] React + Vite admin panel for buses, schedules & notices
-[✓] PostgreSQL 16 + Flyway migrations, pg_dump backups
-[✓] Docker Compose (dev & prod), Nginx with custom subdomains & HTTPS on a VPS
-[✓] Integrations: Cloudinary, BulkSMSBD (OTP), SMTP email, Google sign-in
+**Engineering Highlights**
 
-$ echo $TECH
-Java 21 · Spring Boot · Flutter · React · PostgreSQL · Docker · Nginx · VPS
-```
+- Doctor scheduling and appointment management.
+- Pharmacy and laboratory management.
+- Billing and analytics.
+- JWT authentication with multiple user roles.
+- AI-powered assistant integration.
+
+`Java 17` `Spring Boot` `React` `TypeScript` `MySQL`
 
 ---
 
-### `[2/4]` ⛽ [Fuel Supply Intelligence](https://github.com/mdtareqhasan/Fuel-Management-System)
-`● DEMO LIVE ON VPS 🌐` · Operator Platform · Full-Stack · Java 25 + Spring Boot 3
+### 04. Smart Contact Manager
 
-> Explainable risk analysis, operator-approved decisions and resilient supply coordination for a simulated fuel network — built around the official BUP Fuel Supply Simulator.
+**Spring Boot Web Application**
+
+A contact management application with authentication, cloud storage and social login.
+
+**Engineering Highlights**
+
+- Email verification and authentication.
+- Google and GitHub OAuth2 login.
+- Contact image uploads using Cloudinary.
+- Email sending with attachments.
+- Excel export, search and pagination.
+
+`Java` `Spring Boot` `MySQL` `Thymeleaf` `OAuth2` `Cloudinary`
+
+---
+
+## `~/education`
+
+```text
+Degree      : B.Sc. in Computer Science & Engineering
+University  : Comilla University
+Duration    : 2023 – 2027
+CGPA        : 3.54 / 4.00
+Status      : Currently Studying
+```
+
+## `~/achievements`
+
+```bash
+[2026]  Production deployment — CoU Bus Tracker
+[2026]  Fuel Supply Intelligence — Live VPS Demo
+[2026]  HackFusion 2026 — Leading University, Sylhet
+[ONGOING] Data Structures & Algorithms
+[ONGOING] System Design & Backend Engineering
+```
+
+## `~/github-stats`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/system-architecture.svg" width="640" alt="System architecture">
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=tokyonight&hide_border=true" />
 
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/station-inventory-console.png" width="315" alt="Station inventory console">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/risk-anomaly-summary.png" width="315" alt="Risk summary and anomaly flags">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/proposal-review-dialog.jpg" width="315" alt="Proposal review dialog">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Fuel-Management-System/main/images/grafana-overview-metrics.png" width="315" alt="Grafana metrics overview">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mdtareqhasan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-</div>
-
-```bash
-$ cat features.txt
-[✓] Turns simulator snapshots into station & depot risk, anomaly flags, forecasts and constraint-checked shipment proposals
-[✓] Operator-approved decisions — persisted, idempotent command flow + reconciliation with simulator state
-[✓] Resilience: circuit breaker, bounded retries, SSE refresh with REST polling fallback
-[✓] Survives a simulator outage without lying — console shows INVALID, refuses stale approvals, recovers on its own
-[✓] PostgreSQL 16 + Flyway — 5 tables with DB-enforced constraints (no duplicate commands, no over-shipping)
-[✓] Observability: Prometheus + Grafana dashboards, 8 alert rules as code
-[✓] 150+ backend tests · 31 frontend tests · CI with GitHub Actions
-[✓] Dockerized (6 Compose services) · VPS + Nginx + HTTPS · Basic Auth gated demo
-
-$ echo $TECH
-Java 25 · Spring Boot 3.5 · React 18 · TypeScript · Vite · PostgreSQL 16 · Flyway · Docker Compose · Prometheus · Grafana
-```
-
----
-
-### `[3/4]` 🏥 [Medicare HMS](https://github.com/mdtareqhasan/Medicare_HMS)
-`2025` · Hospital Management System · Full-Stack
-
-> Manages patients, doctors, appointments, prescriptions, lab tests, pharmacy and billing (BDT) in one platform.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/dashboard-dark.png" width="315" alt="Dashboard">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/curebot.png" width="315" alt="CureBot AI">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/doctors.png" width="315" alt="Doctors">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/appointment-booking.png" width="315" alt="Appointment booking">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/pharmacy.png" width="315" alt="Pharmacy">
-<img src="https://raw.githubusercontent.com/mdtareqhasan/Medicare_HMS/main/screenshots/analytics.png" width="315" alt="Analytics">
-
-</div>
-
-```bash
-$ cat features.txt
-[✓] 🤖 AI assistant "CureBot" (Groq LLM) — medical FAQs, appointment guidance & lab-result explanations
-[✓] 👨‍⚕️ Doctor scheduling with conflict detection
-[✓] 💊 Pharmacy inventory, dispensing & prescription tracking
-[✓] 🧪 Lab test requests, sample tracking & results
-[✓] 🧾 Billing & invoicing in BDT (৳)
-[✓] 📊 Analytics dashboard
-[✓] 🔐 JWT auth with 6 user roles
-
-$ echo $TECH
-React 18 · TypeScript · Spring Boot 3.2 · Java 17 · MySQL · Groq AI · Tailwind CSS
-```
-
----
-
-### `[4/4]` 📒 [Smart Contact Manager](https://github.com/mdtareqhasan)
-`2024` · Web Application · Full-Stack
-
-```bash
-$ cat features.txt
-[✓] 🔐 Email signup with verification link
-[✓] 🌐 Google & GitHub social login (OAuth2)
-[✓] 📸 Contact photo upload (AWS / Cloudinary)
-[✓] 📧 Send emails with attachments
-[✓] 📊 Excel export, search, pagination & favorites
-
-$ echo $TECH
-Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · AWS · Cloudinary
-```
-
----
-
-<a name="education"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+education.txt)](#)
-
-```bash
-B.Sc. in Computer Science & Engineering
-Comilla University
-CGPA   : 3.54 / 4.00
-Period : 2023 – 2027 (Running)
-```
-
----
-
-<a name="stats"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+git+stats)](#)
-
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=tokyonight&hide_border=true&border_radius=10)](https://github.com/mdtareqhasan)
-
-![followers](https://img.shields.io/github/followers/mdtareqhasan?style=for-the-badge&logo=github&labelColor=1a1b26&color=7aa2f7)
-![repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmdtareqhasan&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&labelColor=1a1b26&color=bb9af7)
-
-![contributions](https://ghchart.rshah.org/7aa2f7/mdtareqhasan)
+<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=mdtareqhasan&theme=tokyo-night&hide_border=true" />
 
 </div>
 
 ---
 
-<a name="achievements"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+cat+achievements.log)](#)
+## `~/contact`
 
 ```bash
-[2026] 🌐 Live production system: CoU Bus Tracker
-[2026] ⛽ Fuel Supply Intelligence — demo live (HTTPS)
-[2026] 🥇 HackFusion 2026 — Leading Univ., Sylhet
-[----] 📝 System Design notes (PDF): CAP, scaling..
-[now ] 📊 Practising DSA daily
+tareq@dev:~$ ./connect.sh
+
+Let's build something meaningful.
 ```
-
----
-
-<a name="contact"></a>
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=bb9af7&background=1a1b26&center=false&vCenter=true&repeat=false&width=460&height=36&lines=%E2%9D%AF+.%2Fcontact.sh)](#)
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-bb9af7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26)](mailto:hasantareqoishi@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-md--tareq--hasan-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26)](https://www.linkedin.com/in/md-tareq-hasan-801801343/)
-[![GitHub](https://img.shields.io/badge/GitHub-mdtareqhasan-9ece6a?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26)](https://github.com/mdtareqhasan)
+[![Email](https://img.shields.io/badge/Email-Contact-bb9af7?style=flat-square&logo=gmail&logoColor=white)](mailto:hasantareqoishi@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7aa2f7?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-tareq-hasan-801801343/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-9ece6a?style=flat-square&logo=github&logoColor=white)](https://github.com/mdtareqhasan)
 
-[![t](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=1500&color=bb9af7&background=1a1b26&center=true&vCenter=true&repeat=true&width=700&height=40&lines=tareq%40portfolio%3A~%24+echo+%22Still+learning.+Still+building.%22;Still+learning.+Still+building.;tareq%40portfolio%3A~%24+_)](#)
+<br/>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:3d59a1,100:1a1b26&height=120&section=footer&animation=fadeIn)
+```text
+Still learning. Still building.
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b26,100:3d59a1&height=3" width="100%" />
 
 </div>
