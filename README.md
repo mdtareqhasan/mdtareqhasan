@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:1a1b26,50:3d59a1,100:bb9af7&text=%3E_%20tareq%40portfolio%3A~%24&fontColor=c0caf5&fontSize=34&fontAlignY=40&animation=fadeIn&desc=Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot&descSize=15&descAlignY=62&descColor=a9b1d6" alt="tareq@portfolio" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2400&pause=3500&color=7ee787&background=1a1b26&center=true&vCenter=true&repeat=true&width=760&height=70&lines=Md.+Tareq+Hasan" alt="Md. Tareq Hasan">
 
