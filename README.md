@@ -19,7 +19,7 @@
 <img src="https://komarev.com/ghpvc/?username=mdtareqhasan&label=PROFILE+VIEWS&color=00ff88&style=for-the-badge&labelColor=0d1b14" alt="Profile views">
 
 <a href="https://md-tareq-hasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-00ff88?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1b14" alt="Portfolio"></a>
-<a href="https://github.com/mdtareqhasan">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hasantareqoishi@gmail.com">Email</a>
+
 
 </div>
 
