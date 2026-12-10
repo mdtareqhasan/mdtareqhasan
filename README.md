@@ -1,14 +1,14 @@
 <div align="center">
 
 
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=42&duration=2400&pause=3500&color=00ff88&background=0d1b14&center=true&vCenter=true&repeat=true&width=760&height=70&lines=Md.+Tareq+Hasan" alt="Md. Tareq Hasan">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0d1b14&text=Md.%20Tareq%20Hasan&fontColor=00ff88&fontSize=46&fontAlignY=55" width="760" alt="Md. Tareq Hasan">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=1200&color=7ee787&background=0d1b14&center=true&vCenter=true&repeat=true&width=760&height=40&lines=%E2%9D%AF+whoami;Backend+Developer+%C2%B7+Java+%26+Spring+Boot;Docker+%C2%B7+Nginx+%C2%B7+VPS+%C2%B7+HTTPS;Flutter+%C2%B7+React+%C2%B7+PostgreSQL;DSA+%26+System+Design+%E2%80%94+learning+daily;%E2%9D%AF+.%2Fopen_to_collaborate.sh" alt="❯ whoami">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2200&pause=500&color=9ece6a&background=0d1b14&center=true&vCenter=true&repeat=true&width=760&height=36&lines=%5B+OK+%5D+Loading+Java+21+runtime...;%5B+OK+%5D+Starting+Spring+Boot+3+...;%5B+OK+%5D+Connecting+PostgreSQL+...;%5B+OK+%5D+Docker+daemon+running+...;%5B+OK+%5D+Nginx+%2B+HTTPS+online+...;%5B+..+%5D+Compiling+dreams+into+production;%5B+OK+%5D+System+ready.+Welcome%21" alt="[ OK ] Loading Java 21 runtime...">
 
 <br>
+
 
 <br>
 
@@ -45,7 +45,8 @@ $ ./status.sh
 ---
 
 <a name="about"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+about.md" alt="❯ cat about.md">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=01+%E2%9D%AF+cat+about.md" alt="01 ❯ cat about.md"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 > CSE student at Comilla University focused on backend engineering. I build secure REST APIs with **Java and Spring Boot**, work with **PostgreSQL** and **MySQL**, and have deployed real applications end-to-end using **Docker, Docker Compose, a Linux VPS, Nginx and HTTPS**. I also build **Flutter** and **React** clients, and I'm actively practising **DSA** and learning **System Design**.
 
@@ -58,7 +59,8 @@ learn:  "DSA, System Design"
 ---
 
 <a name="skills"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+ls+skills%2F" alt="❯ ls skills/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=02+%E2%9D%AF+ls+skills%2F" alt="02 ❯ ls skills/"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 ```yaml
 backend:
@@ -98,7 +100,8 @@ fundamentals:
 ---
 
 <a name="projects"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cd+projects%2F" alt="❯ cd projects/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=03+%E2%9D%AF+cd+projects%2F" alt="03 ❯ cd projects/"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 
 ### `[1/4]` 🚌 CoU Bus Tracker (CoU Jatra)
@@ -205,7 +208,8 @@ A contact management web app with social login and email features.
 ---
 
 <a name="education"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+education.txt" alt="❯ cat education.txt">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=04+%E2%9D%AF+cat+education.txt" alt="04 ❯ cat education.txt"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 ```yaml
 degree:     "B.Sc. in CSE"
@@ -217,7 +221,8 @@ period:     "2023 – 2027 (Running)"
 ---
 
 <a name="stats"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+git+stats" alt="❯ git stats">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=05+%E2%9D%AF+git+stats" alt="05 ❯ git stats"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdtareqhasan&theme=dark&background=0d1b14&ring=00ff88&fire=7ee787&currStreakNum=00ff88&sideNums=7ee787&currStreakLabel=00ff88&sideLabels=56d364&dates=9ece6a&hide_border=true&border_radius=10" alt="GitHub streak">
@@ -235,7 +240,8 @@ period:     "2023 – 2027 (Running)"
 ---
 
 <a name="achievements"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+cat+achievements.log" alt="❯ cat achievements.log">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=06+%E2%9D%AF+cat+achievements.log" alt="06 ❯ cat achievements.log"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 ```diff
 + [2026] 🌐 CoU Bus Tracker → production
@@ -247,7 +253,8 @@ period:     "2023 – 2027 (Running)"
 ---
 
 <a name="contact"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=440&height=36&lines=%E2%9D%AF+.%2Fcontact.sh" alt="❯ ./contact.sh">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=07+%E2%9D%AF+.%2Fcontact.sh" alt="07 ❯ ./contact.sh"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 <p align="center">
 <a href="mailto:hasantareqoishi@gmail.com"><img src="https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-2ea043?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1b14" alt="Email"></a>
