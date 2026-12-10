@@ -18,9 +18,35 @@
 
 <img src="https://komarev.com/ghpvc/?username=mdtareqhasan&label=PROFILE+VIEWS&color=00ff88&style=for-the-badge&labelColor=0d1b14" alt="Profile views">
 
+<a href="https://md-tareq-hasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-00ff88?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1b14" alt="Portfolio"></a>
 <a href="https://github.com/mdtareqhasan">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:hasantareqoishi@gmail.com">Email</a>
 
 </div>
+
+---
+
+<a name="portfolio"></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=00+%E2%9D%AF+open+portfolio.sh" alt="00 ❯ open portfolio.sh"><br>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
+
+<p align="center">
+<a href="https://md-tareq-hasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Visit_My_Portfolio-00ff88?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1b14" alt="Visit my portfolio"></a>
+</p>
+
+**👉 [md-tareq-hasan-portfolio.vercel.app](https://md-tareq-hasan-portfolio.vercel.app)**
+
+A terminal-inspired portfolio site — bold editorial typography fused with an ASCII shell interface. Live projects with screenshots, a lightbox gallery, and every deployment detail.
+
+```yaml
+# ╭─ portfolio.sh ────────────────────────────╮
+design:   "terminal × editorial"
+stack:    "React 18 · Vite 6 · Tailwind v4"
+live:     "https://md-tareq-hasan-portfolio.vercel.app"
+source:   "github.com/mdtareqhasan/Md_Tareq_Hasan_Portfolio"
+# ╰──────────────────────────────────────────╯
+```
+
+---
 
 ```yaml
 # ╭─ tareq@portfolio ~ neofetch ─────────────╮
@@ -285,6 +311,7 @@ period:     "2023 – 2027 (Running)"
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 <p align="center">
+<a href="https://md-tareq-hasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00ff88?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1b14" alt="Portfolio"></a>
 <a href="mailto:hasantareqoishi@gmail.com"><img src="https://img.shields.io/badge/Email-hasantareqoishi%40gmail.com-2ea043?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1b14" alt="Email"></a>
 <a href="https://www.linkedin.com/in/md-tareq-hasan-801801343/"><img src="https://img.shields.io/badge/LinkedIn-md--tareq--hasan-3fb950?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1b14" alt="LinkedIn"></a>
 <a href="https://github.com/mdtareqhasan"><img src="https://img.shields.io/badge/GitHub-mdtareqhasan-00ff88?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1b14" alt="GitHub"></a>
