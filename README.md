@@ -23,7 +23,7 @@
 </div>
 
 ```yaml
-# tareq@portfolio:~$ neofetch
+# ╭─ tareq@portfolio ~ neofetch ─────────────╮
 os:       "Comilla, Bangladesh 🇧🇩"
 uni:      "Comilla University · CSE"
 cgpa:     3.54
@@ -33,36 +33,41 @@ devops:   "Docker · Nginx · VPS · HTTPS"
 clients:  "Flutter · React"
 learning: "DSA · System Design"
 status:   "● Open to Work"
+# ╰──────────────────────────────────────────╯
 ```
 
 ```diff
-$ ./status.sh
+╭─ ./status.sh ────────────────────────────╮
 + ● cou-bus-tracker     deployed · VPS
 + ● fuel-supply-intel   reviewer demo · VPS
 + ● open_to_work        true
+╰──────────────────────────────────────────╯
 ```
 
 ---
 
 <a name="about"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=01+%E2%9D%AF+cat+about.md" alt="01 ❯ cat about.md"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=01+%E2%9D%AF+cat+about.md" alt="01 ❯ cat about.md"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 > CSE student at Comilla University focused on backend engineering. I build secure REST APIs with **Java and Spring Boot**, work with **PostgreSQL** and **MySQL**, and have deployed real applications end-to-end using **Docker, Docker Compose, a Linux VPS, Nginx and HTTPS**. I also build **Flutter** and **React** clients, and I'm actively practising **DSA** and learning **System Design**.
 
 ```yaml
+# ╭─ about.yml ──────────────────────────────╮
 build:  "REST APIs, auth, database design"
 deploy: "containers, Nginx, HTTPS, monitoring"
 learn:  "DSA, System Design"
+# ╰──────────────────────────────────────────╯
 ```
 
 ---
 
 <a name="skills"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=02+%E2%9D%AF+ls+skills%2F" alt="02 ❯ ls skills/"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=02+%E2%9D%AF+ls+skills%2F" alt="02 ❯ ls skills/"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 ```yaml
+# ╭─ skills/ ────────────────────────────────╮
 backend:
   - "Java · Spring Boot"
   - "Spring Security · Spring Data JPA"
@@ -79,6 +84,7 @@ frontend:
   - "Flutter · Dart"
 fundamentals:
   - "DSA · OOP · System Design"
+# ╰──────────────────────────────────────────╯
 ```
 
 <p align="center">
@@ -100,20 +106,25 @@ fundamentals:
 ---
 
 <a name="projects"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=03+%E2%9D%AF+cd+projects%2F" alt="03 ❯ cd projects/"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=03+%E2%9D%AF+cd+projects%2F" alt="03 ❯ cd projects/"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 
-### `[1/4]` 🚌 CoU Bus Tracker (CoU Jatra)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=42&lines=%5B1%2F4%5D+CoU+Bus+Tracker+%28CoU+Jatra%29" alt="[1/4] CoU Bus Tracker (CoU Jatra)">
 
 ```yaml
-status: "● deployed in production"
-java: 21
+# ╭─ cou-bus-tracker ────────────────────────╮
+status:  "● deployed in production"
+java:    21
+stack:
+  - "Spring Boot · Spring Security · JWT"
+  - "PostgreSQL · Flyway"
+  - "Flutter · React"
+  - "Docker Compose · Nginx"
+# ╰──────────────────────────────────────────╯
 ```
 
 A transport platform for Comilla University students, teachers and staff, with live bus tracking.
-
-**Stack:** Spring Boot · Spring Security · JWT · PostgreSQL · Flyway · Flutter · React · Docker Compose · Nginx
 
 - ✅ REST API secured with Spring Security, JWT and role-based access (student, teacher, admin, super admin)
 - ✅ Phone OTP and Google sign-in integrations
@@ -131,16 +142,21 @@ A transport platform for Comilla University students, teachers and staff, with l
 
 ---
 
-### `[2/4]` ⛽ Fuel Supply Intelligence
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=42&lines=%5B2%2F4%5D+Fuel+Supply+Intelligence" alt="[2/4] Fuel Supply Intelligence">
 
 ```yaml
-status: "● reviewer demo on VPS (gated)"
-java: 25
+# ╭─ fuel-supply-intelligence ───────────────╮
+status:  "● reviewer demo on VPS (gated)"
+java:    25
+stack:
+  - "Spring Boot 3.5 · PostgreSQL 16"
+  - "Flyway · React · TypeScript"
+  - "Prometheus · Grafana"
+  - "Docker Compose · Nginx"
+# ╰──────────────────────────────────────────╯
 ```
 
 An operator platform that turns simulator snapshots into risk analysis, forecasts and shipment proposals that a human must approve.
-
-**Stack:** Spring Boot 3.5 · React · TypeScript · PostgreSQL 16 · Flyway · Prometheus · Grafana · Docker Compose · Nginx
 
 - ✅ Explainable risk analysis, forecasting and rule-based anomaly detection
 - ✅ Operator-approved decisions through a persisted, idempotent command flow
@@ -159,16 +175,20 @@ An operator platform that turns simulator snapshots into risk analysis, forecast
 
 ---
 
-### `[3/4]` 🏥 Medicare HMS
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=42&lines=%5B3%2F4%5D+Medicare+HMS" alt="[3/4] Medicare HMS">
 
 ```yaml
-status: "● 2025 · full-stack"
-java: 17
+# ╭─ medicare-hms ───────────────────────────╮
+status:  "● 2025 · full-stack"
+java:    17
+stack:
+  - "Spring Boot 3.2 · JWT"
+  - "React 18 · TypeScript · Tailwind CSS"
+  - "MySQL · Groq AI"
+# ╰──────────────────────────────────────────╯
 ```
 
 A hospital management system covering patients, doctors, pharmacy, laboratory and billing, with an AI assistant.
-
-**Stack:** Spring Boot 3.2 · React 18 · TypeScript · MySQL · Tailwind CSS · Groq AI · JWT
 
 - ✅ Patient records and doctor scheduling with conflict detection
 - ✅ Pharmacy inventory and laboratory test workflow
@@ -187,15 +207,19 @@ A hospital management system covering patients, doctors, pharmacy, laboratory an
 
 ---
 
-### `[4/4]` 📒 Smart Contact Manager
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=42&lines=%5B4%2F4%5D+Smart+Contact+Manager" alt="[4/4] Smart Contact Manager">
 
 ```yaml
-status: "● 2024 · web application"
+# ╭─ smart-contact-manager ──────────────────╮
+status:  "● 2024 · web application"
+stack:
+  - "Java · Spring Boot · Thymeleaf"
+  - "MySQL · OAuth2"
+  - "Cloudinary · AWS"
+# ╰──────────────────────────────────────────╯
 ```
 
 A contact management web app with social login and email features.
-
-**Stack:** Java · Spring Boot · MySQL · Thymeleaf · OAuth2 · Cloudinary · AWS
 
 - ✅ Email signup with a verification link
 - ✅ Google and GitHub login (OAuth2)
@@ -208,20 +232,22 @@ A contact management web app with social login and email features.
 ---
 
 <a name="education"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=04+%E2%9D%AF+cat+education.txt" alt="04 ❯ cat education.txt"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=04+%E2%9D%AF+cat+education.txt" alt="04 ❯ cat education.txt"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 ```yaml
+# ╭─ education.yml ──────────────────────────╮
 degree:     "B.Sc. in CSE"
 university: "Comilla University"
 cgpa:       3.54   # out of 4.00
 period:     "2023 – 2027 (Running)"
+# ╰──────────────────────────────────────────╯
 ```
 
 ---
 
 <a name="stats"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=05+%E2%9D%AF+git+stats" alt="05 ❯ git stats"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=05+%E2%9D%AF+git+stats" alt="05 ❯ git stats"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 <p align="center">
@@ -240,20 +266,22 @@ period:     "2023 – 2027 (Running)"
 ---
 
 <a name="achievements"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=06+%E2%9D%AF+cat+achievements.log" alt="06 ❯ cat achievements.log"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=06+%E2%9D%AF+cat+achievements.log" alt="06 ❯ cat achievements.log"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 ```diff
+╭─ achievements.log ───────────────────────╮
 + [2026] 🌐 CoU Bus Tracker → production
 + [2026] ⛽ Fuel Supply Intelligence demo live
 + [2026] 🥇 HackFusion 2026 · Leading Univ.
 ! [ now] 📊 DSA & System Design practice
+╰──────────────────────────────────────────╯
 ```
 
 ---
 
 <a name="contact"></a>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=200&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=false&width=760&height=46&lines=07+%E2%9D%AF+.%2Fcontact.sh" alt="07 ❯ ./contact.sh"><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=2500&color=00ff88&background=0d1b14&center=false&vCenter=true&repeat=true&width=760&height=46&lines=07+%E2%9D%AF+.%2Fcontact.sh" alt="07 ❯ ./contact.sh"><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00ff88,100:0d1b14" width="760" alt="">
 
 <p align="center">
